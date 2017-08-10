@@ -27,3 +27,7 @@ El siguiente paso es importar el respaldo a la base de datos **development**, lo
 Cuando el proceso termine tendrás una copia exacta de la base de datos que esta en heroku hacia tu local.
 
 > Habrán algunas alertas, pero debes ignorarlas. 
+
+## Importar la base de datos en Ubuntu
+
+    $ /usr/bin/pg_restore --verbose --clean --no-acl --no-owner --no-password -h localhost -U postgres -d development latest.dump
